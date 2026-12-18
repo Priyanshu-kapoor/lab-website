@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import { load } from '../lib/data.js';
+const research = load('research');
+const isPh = (t = '') => t.startsWith('[');
+---
+<Base title="Research" description="Our research in optical coherence tomography, polarization, label-free and computational imaging.">
+  <section class="wrap page-head">
+    <p class="label">Research</p>
+    <h1 class="h1" style="font-size:clamp(34px,6vw,54px)">Seeing what light can tell us about living tissue.</h1>
+    <p class="lead">We image biological and medical samples, study how light interacts with tissue, and build instruments robust enough to move from our lab into clinics and hospitals.</p>
+  </section>
+  <section class="wrap section">
+    {research.map((r, i) => (
+      <article class="r-row" id={r.id}>
+        {r.image ? <Photo name={r.image} alt="" sizes="(max-width: 900px) 100vw, 560px" /> : <div />}
+        <div>
+          <p class="label">{`0${i + 1} · ${r.label}`}</p>
+          <h2 class="h3" style="font-size:clamp(24px,3vw,30px)">{r.title}</h2>
+          <p class={isPh(r.summary) ? 'placeholder' : ''}>{r.summary}</p>
+          <p class={isPh(r.detail) ? 'placeholder' : ''}>{r.detail}</p>
+        </div>
+      </article>
+    ))}
+  </section>
+</Base>

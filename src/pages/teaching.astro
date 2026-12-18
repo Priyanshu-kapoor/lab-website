@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { load } from '../lib/data.js';
+const courses = load('teaching');
+---
+<Base title="Teaching" description="Courses taught at the Centre for Biomedical Engineering, IIT Delhi.">
+  <section class="wrap page-head">
+    <p class="label">Teaching</p>
+    <h1 class="h1" style="font-size:clamp(34px,6vw,54px)">Courses</h1>
+    <p class="lead">Courses taught at the Centre for Biomedical Engineering, IIT Delhi.</p>
+  </section>
+  <section class="wrap section">
+    <ul class="list">
+      {courses.map((c) => <li><span class="meta">{c.code}</span><br /><strong>{c.name}</strong>{c.note && <><br /><span class="muted">{c.note}</span></>}</li>)}
+    </ul>
+  </section>
+</Base>

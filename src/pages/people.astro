@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import Avatar from '../components/Avatar.astro';
+import { load } from '../lib/data.js';
+const people = load('people');
+const pi = people.pi;
+const isPh = (t = '') => t.startsWith('[');
+---
+<Base title="People" description="The people in the lab: PI, PhD and Masters students, project staff and interns.">
+  <section class="wrap page-head">
+    <p class="label">People</p>
+    <h1 class="h1" style="font-size:clamp(34px,6vw,54px)">The team</h1>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h2">Principal Investigator</h2>
+    <div class="pi">
+      <Avatar person={pi} />
+      <div>
+        <p class="person-name" style="font-size:26px;margin-top:0">{pi.name}</p>
+        <p class="person-meta" style="margin-bottom:16px">{pi.role}</p>
+        <p class={isPh(pi.bio) ? 'placeholder' : ''} style="font-size:17px;line-height:1.65;max-width:640px">{pi.bio}</p>
+        <p class="mono" style="font-size:14px">
+          <a href={`mailto:${pi.email}`}>{pi.email}</a> ·
+          <a href={pi.scholar} rel="noopener">Google Scholar</a> ·
+          <a href={pi.orcid} rel="noopener">ORCID</a> ·
+          <a href={pi.linkedin} rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h2">Current members</h2>
+    <div class="grid-people">
+      {people.current.map((p) => (
+        <div>
+          <Avatar person={p} />
+          <p class="person-name">{p.name}</p>
+          <p class="person-meta">{p.role}{p.since ? `, since ${p.since}` : ''}</p>
+          {p.project && <p class="person-meta">{p.project}</p>}
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h2">Past members</h2>
+    <ul class="list">
+      {people.past.map((p) => <li><strong>{p.name}</strong> <span class="meta">· {p.role}, {p.from}, {p.year}</span></li>)}
+    </ul>
+  </section>
+</Base>

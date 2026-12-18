@@ -1,0 +1,19 @@
+# Lab-wide details used on every page.
+# Edit the text after the colon. Keep the quotes.
+
+name: "[Lab Name]"            # the new lab name, e.g. "XYZ Lab"
+tagline: "Health optics · CBME · IIT Delhi"
+institution: "Centre for Biomedical Engineering (CBME), IIT Delhi"
+
+email: "pmukherjee@cbme.iitd.ac.in"
+phone: "+91 11 2659 1333"
+address: "Cabin 4B-7, Block IV, Centre for Biomedical Engineering, Indian Institute of Technology Delhi, Hauz Khas, New Delhi 110016"
+
+links:
+  scholar: "https://scholar.google.com/citations?user=MUwLzbEAAAAJ"
+  orcid: "https://orcid.org/0000-0002-5752-9963"
+  linkedin: "https://linkedin.com/in/pmukherjee-iitd/"
+
+# Set to false when the site goes live. It removes the draft banner
+# and lets Google index the site.
+draft: true

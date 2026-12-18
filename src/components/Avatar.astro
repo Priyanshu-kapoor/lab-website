@@ -1,0 +1,8 @@
+---
+// Person photo, or their initials when no photo is set.
+import { url, initials } from '../lib/data.js';
+const { person } = Astro.props;
+---
+{person.photo
+  ? <img class="avatar" src={url(`/images/people/${person.photo}`)} alt={`Portrait of ${person.name}`} loading="lazy" />
+  : <div class="avatar avatar--empty" aria-hidden="true">{initials(person.name)}</div>}

@@ -1,0 +1,57 @@
+---
+import '../styles/global.css';
+import { load, url } from '../lib/data.js';
+import Header from '../components/Header.astro';
+
+const { title, description, darkHeader = false } = Astro.props;
+const site = load('site');
+const pageTitle = title ? `${title} · ${site.name}` : `${site.name} · Health optics at IIT Delhi`;
+const desc = description || 'A health optics lab at the Centre for Biomedical Engineering, IIT Delhi, building optical imaging tools from the lab bench to the clinic.';
+
+const ogImage = new URL(url('/images/eye-brown-sidelight-1600.jpg'), Astro.site).href;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={desc} />
+  {site.draft && <meta name="robots" content="noindex, nofollow" />}
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={desc} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:type" content="website" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  {site.draft && <div class="draft" role="note">Draft for lab review. Not the final site.</div>}
+
+  {darkHeader ? (
+    <section class="hero">
+      <slot name="hero-bg" />
+      <Header dark />
+      <slot name="hero" />
+    </section>
+  ) : <Header />}
+
+  <main id="main">
+    <slot />
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>{site.name} · {site.address}</span>
+      <span>
+        <a href={`mailto:${site.email}`}>{site.email}</a> ·
+        <a href={site.links.scholar} rel="noopener">Scholar</a> ·
+        <a href={site.links.orcid} rel="noopener">ORCID</a> ·
+        <a href={site.links.linkedin} rel="noopener">LinkedIn</a>
+      </span>
+      <span class="credit">Photos: Unsplash</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+# Research areas, in the order they appear.
+# image: a file name from public/images without the size and extension
+#        (for example "iris-amber-macro"), or "" for no picture.
+
+- id: eye
+  label: "The eye"
+  title: "Eye imaging & OCT"
+  image: "iris-amber-macro"
+  summary: "Optical coherence tomography and polarization-sensitive systems that image the retina and cornea layer by layer, to catch disease before vision is lost."
+  detail: "[CHECK: confirm the eye is the flagship direction, and add 2 to 3 lines on current eye projects.]"
+
+- id: computational
+  label: "The signal"
+  title: "Computational imaging"
+  image: "lens-light-refraction"
+  summary: "Reconstruction algorithms and AI that recover sharper, more useful images from every photon, so clinicians see more, faster."
+  detail: "We develop algorithms that improve imaging systems and fuse several OCT contrasts into a single, richer image."
+
+- id: oct
+  label: "Function"
+  title: "Multi-functional OCT"
+  image: "laser-diode-breadboard"
+  summary: "OCT that shows not only structure but also how tissue lives: its dynamics, blood flow and polarization."
+  detail: "Our dynamic and Jones-matrix OCT methods have been used to study tumour spheroids, organoids, liver, kidney and zebrafish models."
+
+- id: polarization
+  label: "Polarization"
+  title: "Quantitative polarization microscopy"
+  image: "photoelastic-polarization"
+  summary: "Mueller-matrix and other polarization methods that measure properties such as birefringence and depolarization."
+  detail: "Polarization reveals tissue structure that ordinary images miss, without any stains or dyes."
+
+- id: labelfree
+  label: "No labels"
+  title: "Label-free imaging"
+  image: "tissue-micrograph"
+  summary: "Imaging that relies on a sample's own optical properties instead of contrast agents, so living tissue stays in its natural state."
+  detail: "Refractive index, autofluorescence and birefringence all carry information we can read with light."
+
+- id: beyond
+  label: "Next"
+  title: "Beyond the eye"
+  image: "fibre-optic-bundle"
+  summary: "[PLACEHOLDER: growth area, e.g. point-of-care or wearable optics]"
+  detail: "[PLACEHOLDER: 2 to 3 lines on where the lab is heading in health optics.]"

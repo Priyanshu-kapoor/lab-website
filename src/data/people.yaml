@@ -1,0 +1,58 @@
+# Lab members.
+# To add someone: copy one entry (from "- name:" down to the next "- name:"),
+# paste it under the right group and change the details.
+# photo: put the picture in public/images/people/ and write its file name here.
+#        Leave it as "" and the site shows the person's initials instead.
+
+pi:
+  name: "Pradipta Mukherjee, Ph.D."
+  role: "Assistant Professor, CBME, IIT Delhi"
+  photo: ""
+  bio: "[PLACEHOLDER: 3 to 5 line bio of the PI]"
+  email: "pmukherjee@cbme.iitd.ac.in"
+  scholar: "https://scholar.google.com/citations?user=MUwLzbEAAAAJ"
+  linkedin: "https://linkedin.com/in/pmukherjee-iitd/"
+  orcid: "https://orcid.org/0000-0002-5752-9963"
+
+current:
+  - name: "Abritty Kisku"
+    role: "PhD student"
+    since: "Aug 2024"
+    project: "Angiography imaging"
+    photo: ""
+  - name: "Gaurang Garg"
+    role: "PhD student"
+    since: "Aug 2025"
+    project: "Computational imaging"
+    photo: ""
+  - name: "Dhruv Singh"
+    role: "M.Tech student"
+    since: ""
+    project: "Full-field OCT"
+    photo: ""
+
+past:
+  - name: "Sufia Jilani"
+    role: "Project staff"
+    from: "Jamia Millia Islamia"
+    year: "2025"
+  - name: "Devraj Singh"
+    role: "Intern"
+    from: "IIT (BHU)"
+    year: "2025"
+  - name: "Opplian Iniyan"
+    role: "Intern"
+    from: "IIT (BHU)"
+    year: "2025"
+  - name: "Rishab Ashwin Iyer"
+    role: "Intern"
+    from: "IIT Hyderabad"
+    year: "2025"
+  - name: "Shravan Ramakrishnan"
+    role: "Intern"
+    from: "NIT Rourkela"
+    year: "2025"
+  - name: "Sampriya Behera"
+    role: "Intern"
+    from: "Amity University Haryana"
+    year: "2025"

@@ -1,0 +1,99 @@
+---
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import Avatar from '../components/Avatar.astro';
+import { load, url } from '../lib/data.js';
+
+const site = load('site');
+const research = load('research');
+const people = load('people');
+const news = load('news').slice(0, 3);
+const [big1, big2, ...rest] = research;
+const small = rest.filter((r) => r.id !== 'beyond').slice(0, 2).concat(research.filter((r) => r.id === 'beyond'));
+const team = [people.pi, ...people.current];
+const isPh = (t = '') => t.startsWith('[');
+---
+<Base darkHeader>
+  <div slot="hero-bg" class="hero__img">
+    <Photo name="eye-brown-sidelight" alt="Close-up of a brown eye, lit from the side" eager />
+  </div>
+  <div slot="hero" class="wrap hero__body">
+    <p class="label">{site.tagline}</p>
+    <h1 class="h1">Light that looks inside the body, starting with the eye.</h1>
+    <p class="intro">We build optical imaging tools (OCT, polarization and computational imaging) and take them from the lab bench to the clinic.</p>
+    <div class="actions">
+      <a class="btn btn--light" href={url('/research/')}>Our research</a>
+      <a class="btn btn--ghost" href={url('/join/')}>Join the lab</a>
+    </div>
+  </div>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2 class="h2">What we work on</h2>
+      <a class="mono" href={url('/research/')}>All research →</a>
+    </div>
+    <div class="grid-2">
+      {[big1, big2].map((r, i) => (
+        <article class="card">
+          <Photo name={r.image} alt="" sizes="(max-width: 900px) 100vw, 580px" />
+          <div class="card__body">
+            <p class="label" style="margin-bottom:8px">{`0${i + 1} · ${r.label}`}</p>
+            <h3 class="h3" style="font-size:26px">{r.title}</h3>
+            <p>{r.summary}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+    <div class="grid-3 mini rule">
+      {small.map((r, i) => (
+        <div>
+          <p class="label">{`0${i + 3}`}</p>
+          <h3>{r.title}</h3>
+          <p class={isPh(r.summary) ? 'placeholder' : ''}>{r.summary}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="band">
+      <Photo name="eye-exam-phoropter-child" alt="A child having an eye test at a phoropter" sizes="(max-width: 900px) 100vw, 640px" />
+      <div class="band__text">
+        <p class="label">Why we do this</p>
+        <h2>Every instrument we build ends with a patient.</h2>
+        <p>Much vision loss can be prevented if it is caught early. We design imaging that is sharper, faster and more affordable, so screening can reach more people.</p>
+        <a href={url('/research/')}>Our clinical work →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2 class="h2">Who's in the lab</h2>
+      <a class="mono" href={url('/people/')}>Everyone →</a>
+    </div>
+    <div class="grid-people">
+      {team.map((p) => (
+        <div>
+          <Avatar person={p} />
+          <p class="person-name">{p.name}</p>
+          <p class="person-meta">{p.role}{p.project ? ` · ${p.project}` : ''}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap section" style="display:flex;flex-wrap:wrap;gap:48px">
+    <div style="flex:1 1 560px;min-width:0">
+      <h2 class="h2" style="font-size:32px;margin-bottom:20px">Latest</h2>
+      <ul class="list">
+        {news.map((n) => <li><span class="meta">{n.date} · </span>{n.link ? <a href={n.link} rel="noopener">{n.text}</a> : n.text}</li>)}
+      </ul>
+    </div>
+    <div class="joinbox" style="flex:1 1 340px;min-width:0;align-self:start">
+      <h2>Want to join?</h2>
+      <p>We take PhD students, postdocs and interns who like building things with light, lenses and code.</p>
+      <a class="btn" href={url('/join/')}>See openings</a>
+    </div>
+  </section>
+</Base>

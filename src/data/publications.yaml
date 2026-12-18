@@ -1,0 +1,134 @@
+# Publications.
+# To add a paper: copy one entry and change it. Newest first.
+# type: journal | conference | patent
+#
+# DRAFT NOTE: the titles below are short summaries taken from the old site.
+# Before launch, replace them with the exact titles and full author lists
+# (easiest: export a BibTeX file from Google Scholar and send it over).
+
+- type: journal
+  year: 2024
+  authors: "Lim et al."
+  title: "Dynamic OCT imaging of radish sprouts"
+  venue: "Journal of Biophotonics, e202400254"
+  link: "https://doi.org/10.1002/jbio.202400254"
+- type: journal
+  year: 2024
+  authors: "Seesan et al."
+  title: "Deep-learning scatterer-density estimator for OCT"
+  venue: "Biomedical Optics Express 15, 2832–2848"
+  link: "https://opg.optica.org/boe/abstract.cfm?uri=boe-15-5-2832"
+- type: journal
+  year: 2024
+  authors: "Abd El-Sadek et al."
+  title: "Dynamic OCT of drug response in tumour spheroids"
+  venue: "Scientific Reports 14, 3366"
+  link: "https://doi.org/10.1038/s41598-024-53171-4"
+- type: journal
+  year: 2024
+  authors: "Zhu et al."
+  title: "Reducing polarization artifacts in Jones-matrix PS-OCT"
+  venue: "Biomedical Optics Express 15, 256–276"
+  link: "https://opg.optica.org/boe/abstract.cfm?uri=boe-15-1-256"
+- type: journal
+  year: 2023
+  authors: "Mukherjee et al."
+  title: "3D dynamic OCT of renal tubular function"
+  venue: "Scientific Reports 13, 15324"
+  link: "https://doi.org/10.1038/s41598-023-42559-3"
+- type: journal
+  year: 2023
+  authors: "Abd El-Sadek et al."
+  title: "Label-free drug response of human tumour spheroids"
+  venue: "Scientific Reports 13, 15377"
+  link: "https://doi.org/10.1038/s41598-023-41846-3"
+- type: journal
+  year: 2023
+  authors: "Tomita et al."
+  title: "Theoretical model for en face OCT and differential contrast imaging"
+  venue: "Biomedical Optics Express 14, 3100–3124"
+  link: "https://opg.optica.org/boe/abstract.cfm?uri=boe-14-7-3100"
+- type: journal
+  year: 2023
+  authors: "Morishita et al."
+  title: "Label-free activity imaging of alveolar organoids"
+  venue: "Biomedical Optics Express 14, 2333–2351"
+  link: "https://opg.optica.org/boe/abstract.cfm?uri=boe-14-5-2333"
+- type: journal
+  year: 2022
+  authors: "Mukherjee et al."
+  title: "Label-free metabolic imaging of NAFLD liver"
+  venue: "Biomedical Optics Express 13, 4071–4086"
+  link: "https://opg.optica.org/boe/abstract.cfm?uri=boe-13-7-4071"
+- type: journal
+  year: 2022
+  authors: "Lichtenegger et al."
+  title: "Longitudinal PS-OCT of a zebrafish xenograft tumour model"
+  venue: "Scientific Reports 12, 15381"
+  link: "https://doi.org/10.1038/s41598-022-19483-z"
+- type: journal
+  year: 2022
+  authors: "Zhu et al."
+  title: "Computational refocusing of Jones-matrix PS-OCT"
+  venue: "Biomedical Optics Express 13, 2975–2994"
+  link: "https://opg.optica.org/boe/abstract.cfm?uri=boe-13-5-2975"
+- type: journal
+  year: 2022
+  authors: "Lichtenegger et al."
+  title: "Jones-matrix OCT of adult zebrafish models"
+  venue: "Biomedical Optics Express 13, 2202–2223"
+  link: "https://opg.optica.org/boe/abstract.cfm?uri=boe-13-4-2202"
+- type: journal
+  year: 2022
+  authors: "Lichtenegger et al."
+  title: "Multicontrast PS-OCT of wildtype zebrafish across three developmental stages"
+  venue: "Journal of Biomedical Optics 27, 016001"
+  link: "https://doi.org/10.1117/1.JBO.27.1.016001"
+- type: journal
+  year: 2022
+  authors: "Seesan et al."
+  title: "CNN-based scatterer density and resolution estimators in OCT"
+  venue: "Biomedical Optics Express 13, 168–183"
+  link: "https://opg.optica.org/boe/abstract.cfm?uri=boe-13-1-168"
+- type: journal
+  year: 2021
+  authors: "Abd El-Sadek et al."
+  title: "3D dynamic OCT for tumour spheroid evaluation"
+  venue: "Biomedical Optics Express 12, 6844–6863"
+  link: "https://opg.optica.org/boe/abstract.cfm?uri=boe-12-11-6844"
+- type: journal
+  year: 2021
+  authors: "Mukherjee et al."
+  title: "Jones-matrix OCT of liver microvasculature in mice"
+  venue: "Scientific Reports 11, 20054"
+  link: "https://doi.org/10.1038/s41598-021-98909-6"
+- type: journal
+  year: 2020
+  authors: "Abd El-Sadek et al."
+  title: "OCT tissue dynamics imaging of tumour spheroids"
+  venue: "Biomedical Optics Express 11, 6231–6248"
+  link: "https://opg.optica.org/boe/abstract.cfm?uri=boe-11-11-6231"
+- type: journal
+  year: 2019
+  authors: "Mukherjee et al."
+  title: "Micro-elastographic tissue discrimination with a Mueller matrix microscope"
+  venue: "Biomedical Optics Express 10(8), 3847–3859"
+  link: "https://opg.optica.org/boe/abstract.cfm?uri=boe-10-8-3847"
+- type: journal
+  year: 2019
+  authors: "Mukherjee et al."
+  title: "Glucose sensing with a partial Mueller matrix"
+  venue: "Optik 180, 775–781"
+  link: "https://linkinghub.elsevier.com/retrieve/pii/S0030402618319132"
+- type: journal
+  year: 2019
+  authors: "Mukherjee et al."
+  title: "Complete Mueller matrix polarimeter using dual photoelastic modulators"
+  venue: "Optical Review 26, 23–32"
+  link: "https://doi.org/10.1007/s10043-018-0475-7"
+- type: patent
+  year: 2022
+  authors: "Yoshiaki Yasuno, Pradipta Mukherjee, Ibrahim Abd El-Sadek, Arata Miyazawa"
+  title: "Evaluation Device, Evaluation Method, and Program"
+  venue: "US Patent Application 20220390357"
+  link: ""

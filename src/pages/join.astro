@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import { load } from '../lib/data.js';
+const site = load('site');
+const roles = [
+  ['PhD', 'Email your CV. Formal applications go through the CBME, IIT Delhi PG admissions portal in the Fall (July to August) or Spring (December to January) cycle.'],
+  ['Postdoc', 'If you have your own fellowship, email your CV and a short research proposal. You can also apply through IIT Delhi\'s institute postdoctoral positions and send your CV.'],
+  ['Masters project', 'For a final-year project or dissertation, email with your interests.'],
+  ['Internship', 'Email your CV and a short statement of purpose.'],
+];
+---
+<Base title="Join us" description="Openings for PhD students, postdocs, Masters students and interns.">
+  <section class="wrap page-head">
+    <p class="label">Join us</p>
+    <h1 class="h1" style="font-size:clamp(34px,6vw,54px)">Build the future of health optics with us.</h1>
+    <p class="lead">We welcome people from physics, optics, biomedical, electrical and electronics engineering, computer science, biology, medicine and related fields.</p>
+  </section>
+  <section class="wrap section">
+    <div class="r-row" style="border-top:0;padding-top:0">
+      <Photo name="microscope-silhouette" alt="" sizes="(max-width: 900px) 100vw, 560px" />
+      <ul class="list">
+        {roles.map(([t, d]) => <li><strong>{t}</strong><br /><span class="muted">{d}</span></li>)}
+      </ul>
+    </div>
+    <p style="margin-top:32px"><a class="btn" href={`mailto:${site.email}`}>Email {site.email}</a></p>
+  </section>
+</Base>

@@ -1,0 +1,21 @@
+# News, newest first. Copy an entry to add one.
+# link is optional; leave it as "" if there is none.
+
+- date: "May 2025"
+  text: "Five undergraduate students from several institutes joined the lab for two-month summer internships."
+  link: ""
+- date: "Jan 2025"
+  text: "Pradipta gave an invited talk on dynamic OCT for label-free 3D tissue imaging at a workshop at IIEST Shibpur."
+  link: "https://workshoprteop2025.iiests.ac.in/"
+- date: "Sep 2024"
+  text: "Sufia Jilani joined as a project assistant after an M.Sc. in Biophysics from Jamia Millia Islamia."
+  link: ""
+- date: "Sep 2024"
+  text: "Pradipta spoke on label-free dynamic tomographic microscopy in the CBME Achievers' Talk Series."
+  link: ""
+- date: "Jul 2024"
+  text: "Abritty Kisku joined as a PhD student, working on multimodal imaging, AI and animal models."
+  link: ""
+- date: "Feb 2024"
+  text: "Pradipta joined CBME, IIT Delhi as an Assistant Professor and founded the lab."
+  link: ""
