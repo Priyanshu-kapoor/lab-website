@@ -1,7 +1,7 @@
 # Lab-wide details used on every page.
 # Edit the text after the colon. Keep the quotes.
 
-name: "[Lab Name]"            # the new lab name, e.g. "XYZ Lab"
+name: "Healthcare Optics Research Group"
 tagline: "Health optics · CBME · IIT Delhi"
 institution: "Centre for Biomedical Engineering (CBME), IIT Delhi"
 
